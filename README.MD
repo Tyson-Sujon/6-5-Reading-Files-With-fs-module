@@ -41,11 +41,11 @@ To run typescript in node js: npm i tsx
 
 ## **STARTED TUTORIALS:**
 
-6-4: Creating a JSON Based Database
+6-5: Reading Files With fs module
 
 
 
-// join() ----> used for add 2 path
 
-// process.cwd() ----> ata holo project er  location ber korar system
+
+import fs from "fs";
 

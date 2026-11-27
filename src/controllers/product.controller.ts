@@ -11,20 +11,21 @@ const productController = (req:IncomingMessage,res:ServerResponse)=>{
 
 
     if (url === '/products' && method ==='GET') {
-        const products = [
-            {
-                id:1,
-                name: "product-1",
-                price: 20
-            },{
-                id:2,
-                name: "product-2",
-                price: 30,
-            }
+        // const products = [
+        //     {
+        //         id:1,
+        //         name: "product-1",
+        //         price: 20
+        //     },{
+        //         id:2,
+        //         name: "product-2",
+        //         price: 30,
+        //         dx: 90
+        //     }
 
-        ];
+        // ];
 
-        productService();
+        const products = productService();
 
     res.writeHead(200,{"content-type" : "application/json"});
     res.end(JSON.stringify({
